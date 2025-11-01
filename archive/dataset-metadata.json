@@ -1,0 +1,18 @@
+{
+    "title": "ASL Hand Gesture Sign Language Dataset",
+    "id": "your-kaggle-username/asl-hand-gesture-dataset",
+    "licenses": [
+      {
+        "name": "CC BY 4.0"
+      }
+    ],
+    "description": "A self-collected image dataset for Sign Language Recognition containing 12 classes (digits 0-9, 'delete', and 'space'). Each class has 500 images (both hands, various angles, and lighting conditions) at 550×550 resolution. Suitable for training image classification models for ASL digit and gesture recognition.",
+    "keywords": ["sign language", "ASL", "hand gesture", "image classification", "computer vision"],
+    "resources": [
+      {
+        "path": "asl_hand_gestures.zip",
+        "description": "Compressed archive containing all 12 gesture classes in separate folders."
+      }
+    ]
+  }
+  
